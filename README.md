@@ -30,7 +30,8 @@ In the background, I'm just slacking off in FL Studio — twisting mixer knobs, 
 
 ---
 
-### 📡 Contacts
-*   **Telegram [Fastest Response]:** [@ATKAdapter](https://t.me/ATKAdapter)
-*   **Steam Profile:** [Alone The Knight](https://steamcommunity.com/id/AloneTheKnight)
+### 📡 Socials
+*   **Telegram (Quickest Response):** [@ATKAdapter](https://t.me/ATKAdapter)
+*   **Steam:** [Alone The Knight](https://steamcommunity.com/id/AloneTheKnight)
 *   **Discord:** @atkofficial
+*   **YouTube:** [Alone The Knight](https://www.youtube.com/@AloneTheKnight)
