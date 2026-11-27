@@ -3,7 +3,7 @@
 Hi there :3<br>
 I'm a full-stack developer, low-level enthusiast, and hardware geek. I love squeezing maximum performance out of hardware and making software with a minimal footprint.
 
-In the background, I'm just slacking off in FL Studio — twisting mixer knobs, dropping some kind of Phonk and Hardstyle, and thinking it's cool. In my free time, I drill rocks as a Driller in Deep Rock Galactic.
+In the background, I'm just slacking off in FL Studio — twisting mixer knobs, dropping some kind of Phonk and Hardstyle, and thinking it's cool. In my free time, I'm probably wandering through the unsettling world of my all-time favorite game: Little Nightmares >~<
 
 ---
 
@@ -21,12 +21,13 @@ In the background, I'm just slacking off in FL Studio — twisting mixer knobs, 
 
 ### 📂 My small projects
 
-*   **VTools** `[Tauri / Rust]` [🟢 *On GitHub*] — A simple desktop utility, made half-assed, but it weighs nothing and gets the job done.
-*   **FASM/MASM Scripts** `[Assembler]` [🔴 *Not on GitHub*] — Ultra-lightweight autoclickers and utilities for Windows, compiling into pure binaries under 2 KB.
-*   **Brainfuck Interpreter** `[Python]` [🟢 *On GitHub*] — A funny idea that came up after getting to know this language, written on my knee.
-*   **NFC-Banking** `[ESP32-S2 Mini / C++]` [🟡 *WIP*] — A hardware device that reads cards, sends Wi-Fi requests to a TypeScript backend, and goes into Light Sleep to save battery.
-*   **Secret Crypto Project** `[Rust]` [🔴 *Not on GitHub*] — Secret :3
-*   **Demo RSA Algorithm** `[C++]` [💤 *Abandoned*] — A school assignment that I think I overengineered and never finished.
+* **VTools** `[Tauri / Rust]` [🟢 *On GitHub*] — A simple desktop utility, made half-assed, but it weighs nothing and gets the job done.
+* **KSKSKS** `[C++ / VST3]` [🟢 *On GitHub*] — A VST3 sidechain plugin for FL Studio, inspired by Kickstart. Because manually drawing volume automation gets old.
+* **YANA** `[Rust / Desktop]` [🟡 *WIP*] — A desktop pet pony designed to feel alive, keep you company, and make your desktop a little less lonely. Comes with practical features like reminders and event triggers, with more to come.
+* **ATK-CL** `[Rust]` [🟢 *On GitHub*] — An experimental cryptography library featuring custom encryption, password-based key derivation, key separation, and integrity verification. Built from scratch for educational and research purposes.
+* **FASM/MASM Scripts** `[Assembler]` [🔴 *Not on GitHub*] — Ultra-lightweight autoclickers and utilities for Windows, compiling into pure binaries under 2 KB.
+* **Brainfuck Interpreter** `[Python]` [🟢 *On GitHub*] — A funny idea that came up after getting to know this language, written on my knee.
+* **Demo RSA Algorithm** `[C++]` [💤 *Abandoned*] — A school assignment that I think I overengineered and never finished.
 
 ---
 
